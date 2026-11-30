@@ -8,6 +8,7 @@ Open `index.html` in a browser. It's a single file with no build step and nothin
 
 ## How it works
 
+- **Time.** The clock is paused while you plan. Press **Live** with the month's name, or Space, and the month plays out on a calendar while you go between work, school and the gym. Auto-play runs the months on its own.
 - **Your month.** Free time comes in blocks of about 6 hours a week. Fill them with cards: study, gym, delivery shifts, friends. Empty blocks are rest. An energy bar shows whether the plan drains you.
 - **Opportunities.** A few new ones show up each month (overtime, a hackathon, a free course, a trip, a certification exam) and disappear if you skip them.
 - **Questions.** Self-quizzes, job interviews and exams draw from about 95 questions on reading code, electrical basics, personal finance and workplace math. Missed questions come back sooner (spaced repetition). Answering, even wrong, makes more of your studying stick than skipping.
